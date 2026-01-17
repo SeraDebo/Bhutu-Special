@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Still With You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+  <h1>Still With You 🌸</h1>
+  <p id="greeting">You are safe here.</p>
+</header>
+
+<nav>
+  <button onclick="openTab('home')">Today</button>
+  <button onclick="openTab('care')">Care</button>
+  <button onclick="openTab('habits')">Habits</button>
+  <button onclick="openTab('food')">Food</button>
+  <button onclick="openTab('thoughts')">Thoughts</button>
+</nav>
+
+<section id="home" class="section active">
+  <div class="card">
+    <p id="affirmation"></p>
+    <button class="primary" onclick="toggleDark()">🌙 Night mode</button>
+  </div>
+</section>
+
+<section id="care" class="section">
+  <div class="card">
+    <h3>Today’s rhythm</h3>
+    <textarea id="routine" placeholder="Just a few things… nothing perfect."></textarea>
+    <button class="primary" onclick="saveRoutine()">Save gently</button>
+  </div>
+</section>
+
+<section id="habits" class="section">
+  <div class="card">
+    <h3>Small habits</h3>
+    <input id="habitInput" placeholder="One small habit">
+    <button class="primary" onclick="addHabit()">Add</button>
+    <ul id="habitList"></ul>
+  </div>
+</section>
+
+<section id="food" class="section">
+  <div class="card">
+    <h3>Nourish your body</h3>
+    <input id="breakfast" placeholder="Morning food">
+    <input id="lunch" placeholder="Midday food">
+    <input id="dinner" placeholder="Evening food">
+    <input id="water" placeholder="Water today (glasses)">
+    <button class="primary" onclick="saveFood()">Saved 💜</button>
+  </div>
+</section>
+
+<section id="thoughts" class="section">
+  <div class="card">
+    <h3>What’s on your mind?</h3>
+    <textarea id="journal" placeholder="You can be honest here."></textarea>
+    <button class="primary" onclick="saveThought()">Keep it safe</button>
+    <div id="entries"></div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
